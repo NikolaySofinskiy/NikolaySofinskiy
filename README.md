@@ -7,7 +7,7 @@
 * **Языки программирования:** Python (Pandas, NumPy, Matplotlib, Seaborn, SciPy, Pingouin, Statsmodels)
 * **Базы данных & SQL:** PostgreSQL, ClickHouse (JOIN, CTE, оконные функции)
 * **Оркестрация & Автоматизация:** Airflow (DAG с использованием Taskflow API)
-* **Визуализация данных:** Power BI, DataLens (интерактивные дашборды)
+* **Визуализация данных:** Superset, Power BI, DataLens (интерактивные дашборды)
 * **Контроль версий:** Git, GitLab, GitHub
 * **Офисные инструменты:** MS Excel (Power Query, Power Pivot)
 
